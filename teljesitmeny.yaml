@@ -1,0 +1,15 @@
+# Teljesítménykeret – PÉLDA, cseréld a saját projektedre (HANGOLAS.md 2. lépés).
+pelda: true                  # töröld ezt a sort, ha a saját méréseid készen vannak
+
+esetek:                      # a validacio.yaml legalább 2 esete (név szerint) – ezek ismétlődnek a mérésben
+  - Ide az első eset neve
+  - Ide a második eset neve
+ismetles: 20
+
+elotte:                      # a blokk ELEJÉN mért értékek: python teljesitmeny_futtat.py
+  p95_ms: 0
+  kontextus_token_max: 0
+
+koltsegvetes:                # a keret, amit a hangolás után tartasz – a teszt ezt ellenőrzi
+  p95_ms: 0
+  kontextus_token_max: 0
